@@ -20,45 +20,32 @@
 
 ## Selected Work
 
-### Banking RAG & ASR Benchmark
-
-I built a banking-policy assistant with source citations and a paired evaluation that compares retrieval from reference transcripts and automatic speech recognition (ASR) outputs for the same utterances.
-
-[Case study](https://naufalfirdaus.web.id/en/work/banking-rag-asr-benchmark) · [Source code](https://github.com/victoriavals/rag-asr-robustness-benchmark-banking) · [Benchmark protocol](https://github.com/victoriavals/rag-asr-robustness-benchmark-banking/blob/ffb3b72ae4c2df408392605d1725d205d3039634/docs/benchmark_protocol.md)
-
-<p>
-  <a href="https://naufalfirdaus.web.id/en/work/banking-rag-asr-benchmark"><img src="https://naufalfirdaus.web.id/media/projects/banking-rag-asr-benchmark/01-single-sample-comparison-preview.webp" alt="Banking RAG benchmark comparing reference and speech-recognition transcripts" width="480"></a><br>
-  <sub>Paired retrieval example using synthetic policies and scripted transcripts.</sub>
+<p align="center">
+  <a href="https://naufalfirdaus.web.id/en/work/banking-rag-asr-benchmark"><img src="https://naufalfirdaus.web.id/media/projects/banking-rag-asr-benchmark/01-single-sample-comparison-preview.webp" alt="Banking RAG benchmark preview with reference and scripted speech-recognition transcripts" width="48%" align="top"></a>&nbsp;
+  <a href="https://naufalfirdaus.web.id/en/work/yolo26-cctv-person-counter"><img src="https://naufalfirdaus.web.id/media/projects/cctv-person-counter/01-person-counter-pipeline-preview.webp" alt="CCTV Person Counter diagram showing YOLO26s, ByteTrack, and line-crossing reports" width="45%" align="top"></a><br>
+  <sub>Banking RAG synthetic comparison · CCTV counting pipeline</sub>
 </p>
 
-### CCTV Person Counter
-
-I built a pipeline for recorded video that combines a fine-tuned YOLO26s model, ByteTrack, and line-crossing logic to produce person-count reports.
-
-[Case study](https://naufalfirdaus.web.id/en/work/yolo26-cctv-person-counter) · [Source code](https://github.com/victoriavals/yolo26-cctv-person-counter)
-
-<p>
-  <a href="https://naufalfirdaus.web.id/en/work/yolo26-cctv-person-counter"><img src="https://naufalfirdaus.web.id/media/projects/cctv-person-counter/01-person-counter-pipeline-preview.webp" alt="CCTV person-counting pipeline from dataset preparation and YOLO26s training to video tracking and line-crossing reports" width="480"></a><br>
-  <sub>Recorded-video counting pipeline.</sub>
-</p>
-
-### Ollama Provider
-
-I built an OpenAI-compatible gateway for local Ollama models with per-client access policies, request scheduling, streaming, and usage records.
-
-[Case study](https://naufalfirdaus.web.id/en/work/ollama-gateway) · [Source code](https://github.com/victoriavals/ollama-provider)
+- **Banking RAG & ASR Benchmark** · Built a cited banking-policy assistant and a paired retrieval evaluation using reference and speech-recognition transcripts.  
+  [Case study](https://naufalfirdaus.web.id/en/work/banking-rag-asr-benchmark) · [Source code](https://github.com/victoriavals/rag-asr-robustness-benchmark-banking) · [Benchmark protocol](https://github.com/victoriavals/rag-asr-robustness-benchmark-banking/blob/ffb3b72ae4c2df408392605d1725d205d3039634/docs/benchmark_protocol.md)
+- **CCTV Person Counter** · Combined fine-tuned YOLO26s, ByteTrack, and line-crossing logic to count people in recorded video.  
+  [Case study](https://naufalfirdaus.web.id/en/work/yolo26-cctv-person-counter) · [Source code](https://github.com/victoriavals/yolo26-cctv-person-counter)
+- **Ollama Provider** · Built an OpenAI-compatible gateway for local models with per-client access policies, request scheduling, streaming, and usage records.  
+  [Case study](https://naufalfirdaus.web.id/en/work/ollama-gateway) · [Source code](https://github.com/victoriavals/ollama-provider)
 
 ## More Projects
 
-**RoleFit ID** compares a résumé with a target role and turns skill gaps into a weekly learning plan in English or Indonesian. [Case study](https://naufalfirdaus.web.id/en/work/ai-cv-analyzer) · [Source code](https://github.com/victoriavals/simple-multi-agent-cv-analyzer)
+- **RoleFit ID** · Bilingual résumé analysis and a weekly plan to close skill gaps.  
+  [Case study](https://naufalfirdaus.web.id/en/work/ai-cv-analyzer) · [Source code](https://github.com/victoriavals/simple-multi-agent-cv-analyzer)
+- **Density-Aware Vehicle Counting** · YOLO26 research prototype for detection and line-crossing in dense traffic.  
+  [Case study](https://naufalfirdaus.web.id/en/work/density-aware-yolo26-vehicle-counting) · [Source code](https://github.com/victoriavals/density-aware-yolo26-vehicle-counting)
+- **NutriChatBot** · Indonesian nutrition and meal planning assistant with SQLite and ChromaDB retrieval.  
+  [Source code](https://github.com/victoriavals/NutriChatBot)
 
-<p>
-  <a href="https://naufalfirdaus.web.id/en/work/ai-cv-analyzer"><img src="https://naufalfirdaus.web.id/media/projects/rolefit-id/01-workspace-overview-preview.webp" alt="RoleFit ID workspace with a résumé input form and bilingual report preview" width="420"></a><br>
-  <sub>RoleFit ID workspace with a built-in example report.</sub>
+<p align="center">
+  <a href="https://naufalfirdaus.web.id/en/work/ai-cv-analyzer"><img src="https://naufalfirdaus.web.id/media/projects/rolefit-id/01-workspace-overview-preview.webp" alt="RoleFit ID workspace with a résumé input form and a sample report" width="360"></a><br>
+  <sub>RoleFit ID example report</sub>
 </p>
-
-- **Density-Aware Vehicle Counting** evaluates a YOLO26 research prototype for vehicle detection and line-crossing in dense traffic. [Case study](https://naufalfirdaus.web.id/en/work/density-aware-yolo26-vehicle-counting) · [Source code](https://github.com/victoriavals/density-aware-yolo26-vehicle-counting)
-- **NutriChatBot** uses SQLite and ChromaDB retrieval to answer Indonesian nutrition questions and support meal planning. [Source code](https://github.com/victoriavals/NutriChatBot)
 
 [Browse all portfolio projects](https://naufalfirdaus.web.id/en/work)
 
