@@ -1,8 +1,8 @@
-<h1 align="center">Naufal Firdaus</h1>
+<h1 align="center">Hi 👋, I'm Naufal Firdaus</h1>
 
-<p align="center"><strong>AI Engineer</strong> · Jakarta, Indonesia</p>
+<p align="center"><strong>AI Engineer</strong> · LLM/RAG · Computer Vision</p>
 
-<p align="center">I build retrieval-augmented generation (RAG) systems for document question answering and computer vision pipelines for video analytics. My work spans evaluation, model integration, and Python/FastAPI services.</p>
+<p align="center">I build retrieval-augmented generation (RAG) systems for document question answering and computer vision pipelines for video analytics.<br>Based in Jakarta, Indonesia.</p>
 
 <p align="center">
   <a href="https://naufalfirdaus.web.id/en"><strong>Portfolio</strong></a> ·
@@ -62,17 +62,17 @@ Co-author of a JAREE article about an IoT health-monitoring bracelet. [Read the 
 ## Languages & Tools
 
 <p>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" title="OpenCV" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="34" height="34">
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" title="seaborn" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" title="C" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="34" height="34">
-  <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" title="Arduino" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" title="HTML5" width="34" height="34">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" title="CSS3" width="34" height="34">
+  <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" title="FastAPI" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=pytorch" alt="PyTorch" title="PyTorch" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=opencv" alt="OpenCV" title="OpenCV" width="36" height="36">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="36" height="36">
+  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" title="seaborn" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=cpp" alt="C++" title="C++" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" title="Arduino" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" title="HTML5" width="36" height="36">
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" title="CSS3" width="36" height="36">
 </p>
 
 - **LLM and retrieval** · Python, LangGraph, Qdrant, ChromaDB
@@ -83,8 +83,8 @@ Co-author of a JAREE article about an IoT health-monitoring bracelet. [Read the 
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=victoriavals&amp;layout=compact&amp;hide_border=true" alt="Most used languages in my public repositories" width="320" align="top">
-  <img src="https://github-readme-stats.vercel.app/api?username=victoriavals&amp;show_icons=true&amp;hide_border=true" alt="GitHub account statistics" width="430" align="top">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=victoriavals&amp;show_icons=true&amp;locale=en&amp;layout=compact" alt="Most used languages in my public repositories" width="327">
+  <img src="https://github-readme-stats.vercel.app/api?username=victoriavals&amp;show_icons=true&amp;locale=en" alt="GitHub account statistics" width="430">
 </p>
 
 <p align="center">
